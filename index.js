@@ -12,7 +12,7 @@ const PORT = process.env.PORT || 3000;
 // ═══════════════════════════════════════════════════════════
 
 const serverUrls = {
-  server1: process.env.DRAXEN_SERVER_URL || 'https://draxen-mini-bot-b2643cdd2ce6.herokuapp.com',
+  server1: process.env.DRAXEN_SERVER_URL || 'https://draxenminibot-af6d3ac6e38e.herokuapp.com',
 };
 
 const allServers = [
