@@ -1,5 +1,5 @@
 // ᴅʀᴀxᴇɴ-ᴍɪɴɪ — Pair Code Frontend Proxy (HTTP only)
-// Owner: ᴅᴜʟʟᴀʜ xᴍᴅ (255716945971) · Channels: 120363402252728845@newsletter, 120363418906972955@newsletter
+// Owner: ᴅᴜʟʟᴀʜ xᴍᴅ (255716945971) · Channels: 120363402252728845@newsletter, 1203634189069729@newsletter
 
 const express = require('express');
 const axios = require('axios');
