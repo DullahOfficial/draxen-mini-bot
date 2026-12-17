@@ -1,5 +1,5 @@
 // ᴅʀᴀxᴇɴ-ᴍɪɴɪ — Pair Code Frontend Proxy (HTTP only)
-// Owner: ᴅᴜʟʟᴀʜ xᴍᴅ (255716945971) · Channels: 120363402252728845@newsletter, 1203634189069729@newsletter
+// Owner: ᴅᴜʟʟᴀʜ xᴍᴅ (255716945971) · Channels: 120363402252728845@newsletter, 120363418906972955@newsletter
 
 const express = require('express');
 const axios = require('axios');
@@ -12,12 +12,16 @@ const PORT = process.env.PORT || 3000;
 // ═══════════════════════════════════════════════════════════
 
 const serverUrls = {
-  server1: process.env.DRAXEN_SERVER_URL || 'https://draxenminibot-af6d3ac6e38e.herokuapp.com',
+  server1: 'https://draxen-01-c015c20a4252.herokuapp.com',
+  server2: 'https://draxen-02-8d62f29d6685.herokuapp.com',
+  server3: 'https://draxen-03-2a81873b0ebf.herokuapp.com',
+  server4: 'https://draxen-04-fb002a31dfc5.herokuapp.com',
+  server5: 'https://draxen-05-c644cd4afb06.herokuapp.com',
 };
 
-const allServers = [
-  { id: 'server1', name: 'ᴅʀᴀxᴇɴ-ᴍɪɴɪ SERVER 01' },
-];
+const allServers = Object.keys(serverUrls).map((id, i) => ({
+  id, name: 'ᴅʀᴀxᴇɴ-ᴍɪɴɪ SERVER ' + String(i + 1).padStart(2, '0')
+}));
 
 const serverNames = {};
 allServers.forEach(s => { serverNames[s.id] = s.name; });
