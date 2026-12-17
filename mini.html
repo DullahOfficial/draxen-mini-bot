@@ -1,18 +1,17 @@
 <!DOCTYPE html>
-<html lang="en" data-theme="emerald">
+<html lang="en" data-theme="crimson">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
-  <meta name="theme-color" content="#04130e" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#0b0203" />
   <title>ᴅʀᴀxᴇɴ-ᴍɪɴɪ | Pairing</title>
-  <meta name="description" content="ᴅʀᴀxᴇɴ-ᴍɪɴɪ pairing page - generate a WhatsApp pairing code for your own number. No data is stored." />
+  <meta name="description" content="ᴅʀᴀxᴇɴ-ᴍɪɴɪ pairing page - generate a WhatsApp pairing code for your own number. Link only your own number." />
   <meta name="robots" content="index,follow" />
   <meta property="og:type" content="website" />
   <meta property="og:title" content="ᴅʀᴀxᴇɴ-ᴍɪɴɪ | Pairing" />
-  <meta property="og:image" content="https://i.ibb.co/Wv7Wdpdq/dc952b9e29cb.jpg" />
-  <meta property="og:description" content="Generate a WhatsApp pairing code for your own number. No data is stored." />
+  <meta property="og:description" content="Generate a WhatsApp pairing code for your own number. Link only your own number." />
   <meta name="referrer" content="no-referrer" />
-  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect x='3' y='7' width='26' height='22' rx='9' fill='%2310b981'/%3E%3Ccircle cx='11' cy='18' r='3' fill='%23fff'/%3E%3Ccircle cx='21' cy='18' r='3' fill='%23fff'/%3E%3Cpath d='M16 7V2' stroke='%2310b981' stroke-width='3'/%3E%3C/svg%3E" type="image/svg+xml" />
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Orbitron:wght@600;700;800&family=Noto+Naskh+Arabic:wght@600;700&display=swap" rel="stylesheet">
@@ -219,16 +218,66 @@
     @media(max-width:380px){.card{padding:22px 16px 18px;border-radius:24px}.bname{font-size:20px;letter-spacing:2px}.cval{font-size:22px;letter-spacing:4px}.step{font-size:10px}.dp,.dp img{width:74px;height:74px}}
     @media(prefers-reduced-motion:reduce){.orb,.dp::before,.vipbox::after{animation:none}}
 
+
+    /* PRO REFRESH */
+    .card{max-width:440px;padding:24px 24px 20px}
+    .orb{opacity:.35}
+    .brand{gap:10px;margin-bottom:20px}
+    .bname{font-size:25px}
+    .botstage{display:flex;flex-direction:column;align-items:center;gap:8px}
+    .bubble{position:relative;background:var(--surface);border:1px solid rgba(var(--ar),.4);border-radius:14px;padding:8px 14px;font-size:12px;font-weight:600;min-height:34px;animation:up .4s ease both}
+    .bubble::after{content:'';position:absolute;bottom:-5px;left:calc(50% - 5px);width:9px;height:9px;background:var(--bg2);border-right:1px solid rgba(var(--ar),.4);border-bottom:1px solid rgba(var(--ar),.4);transform:rotate(45deg)}
+    .bot{width:104px;height:98px;overflow:visible;--accent:#ef4444;--accent2:#f87171;--err:#f59e0b}
+    .bot .float{animation:bob 3.2s ease-in-out infinite}
+    .bot .head,.bot .body{fill:#f1f5f9;stroke:var(--accent);stroke-width:3}
+    .bot .ear,.bot .tip,.bot .core{fill:var(--accent)}
+    .bot .stem{stroke:var(--accent);stroke-width:4;stroke-linecap:round}
+    .bot .face{fill:#0b1220}
+    .bot .eye{fill:var(--accent2);transform-box:fill-box;transform-origin:center;animation:blink 4s infinite}
+    .bot .mouth,.bot .happy path{fill:none;stroke:var(--accent2);stroke-width:3.5;stroke-linecap:round}
+    .bot .happy{display:none}
+    .bot .shadow{fill:rgba(0,0,0,.35)}
+    .bot .tip,.bot .core{animation:beat 2s ease-in-out infinite}
+    .bot .eyes{transition:transform .25s}
+    .bot.look .eyes{transform:translateY(5px)}
+    .bot.think .eyes{animation:scan 1s ease-in-out infinite alternate}
+    .bot.think .tip{animation-duration:.45s}
+    .bot.win .eyes{display:none}.bot.win .happy{display:inline}
+    .bot.win .float{animation:jump .6s ease 3}
+    .bot.oops .eye,.bot.oops .tip{fill:var(--err)}
+    .bot.oops .mouth{d:path("M70 86q10-8 20 0")}
+    @keyframes bob{50%{transform:translateY(-6px)}}
+    @keyframes blink{0%,92%,100%{transform:scaleY(1)}96%{transform:scaleY(.1)}}
+    @keyframes beat{50%{opacity:.35}}
+    @keyframes scan{from{transform:translateX(-7px)}to{transform:translateX(7px)}}
+    @keyframes jump{50%{transform:translateY(-16px)}}
+    .notice{font-size:11.5px;line-height:1.6;color:var(--muted);border:1px solid var(--line);background:var(--surface);border-radius:14px;padding:11px 13px}
+    .card>.cols>div{min-width:0}
+    .step{white-space:normal;line-height:1.3}
+    @media(min-width:900px){
+      .card{max-width:900px;padding:30px}
+      .cols{display:grid;grid-template-columns:1fr 1fr;gap:30px;align-items:center}
+    }
+    [data-theme="crimson"]{--bg:#0b0203;--bg2:#24060b;--panel:rgba(26,8,11,.82);--accent:#ef233c;--accent2:#ff5c6c;--ar:239,35,60;--on:#fff}
+    [data-theme="crimson"] .card{border-color:rgba(var(--ar),.55);box-shadow:0 30px 80px rgba(0,0,0,.65),0 0 70px rgba(var(--ar),.22)}
+    [data-theme="crimson"] .card::before{left:0;right:0;height:3px;background:linear-gradient(90deg,transparent,#ef233c,#ff8a94,#ef233c,transparent)}
+    [data-theme="crimson"] .bname{background:linear-gradient(92deg,#fff 25%,#ff5c6c 60%,#ef233c);-webkit-background-clip:text;background-clip:text}
+    [data-theme="crimson"] .gen{text-transform:uppercase;letter-spacing:1.4px}
+    [data-theme="crimson"] .gen:disabled{opacity:.6}
+    @media(prefers-reduced-motion:reduce){.bot *{animation:none!important}}
+    .tbtn select{background:transparent;border:0;color:inherit;font:inherit;outline:0;cursor:pointer;max-width:150px}
+    .tbtn select option{background:#24060b;color:#fff}
+    [dir="rtl"] .inp{direction:ltr}
+    [dir="rtl"] .bubble,[dir="rtl"] .infobox,[dir="rtl"] .notice{line-height:1.9}
   </style>
 </head>
 <body>
   <div class="bgfx" aria-hidden="true"><span class="orb o1"></span><span class="orb o2"></span><span class="orb o3"></span><span class="gridfx"></span></div>
-  </div>
 
   <div class="topbar">
-    <div><button class="tbtn" id="langBtn"><i class="fas fa-globe"></i> <span id="langLabel">EN</span></button></div>
+    <div><label class="tbtn"><i class="fas fa-globe"></i><select id="langSel" aria-label="Language"><option value="EN">English</option><option value="UR">اردو</option><option value="HI">हिन्दी</option><option value="AR">العربية</option><option value="FR">Français</option><option value="ID">Indonesia</option><option value="SW">Kiswahili (Tanzania)</option><option value="ES">Español</option><option value="PT">Português</option><option value="BN">বাংলা</option></select></label></div>
     <div>
-      <button class="tbtn" id="themeBtn"><i class="fas fa-palette"></i> Theme</button>
+      <button class="tbtn" id="themeBtn"><i class="fas fa-palette"></i> <span data-l="theme">Theme</span></button>
       <button class="tbtn icon" id="menuBtn"><i class="fas fa-bars"></i></button>
     </div>
   </div>
@@ -250,31 +299,45 @@
 
   <div class="pover" id="aboutPanel"><div class="pbox"><button class="pclose" data-x="aboutPanel"><i class="fas fa-times"></i></button>
     <div class="ptitle"><i class="fas fa-info-circle"></i> About ᴅʀᴀxᴇɴ-ᴍɪɴɪ</div>
-    <p class="ptext">ᴅʀᴀxᴇɴ-ᴍɪɴɪ ek <strong style="color:var(--text)">saaf-suthra aur transparent</strong> pairing agent hai. Yeh system sirf logon ki madad ke liye banaya gaya hai.</p>
-    <ul class="plist"><li>Hum kisi bhi user ka data store nahi karte.</li><li>Koi personal info third-party ke sath share nahi hoti.</li><li>Illegal activity ke liye nahi banaya gaya.</li><li>Maqsad sirf asani aur behtari hai.</li></ul>
+    <p class="ptext" data-l="aboutP">ᴅʀᴀxᴇɴ-ᴍɪɴɪ is a simple and transparent pairing agent made to help people.</p>
+    <ul class="plist"><li data-l="a1">Your session is used on the server to run the bot.</li><li data-l="a2">Not made for any illegal activity.</li><li data-l="a3">Our goal is to make things easy.</li></ul>
   </div></div>
   <div class="pover" id="channelPanel"><div class="pbox"><button class="pclose" data-x="channelPanel"><i class="fas fa-times"></i></button>
-    <div class="ptitle"><i class="fab fa-whatsapp"></i> Official Channel</div>
-    <p class="ptext">Updates, announcements aur support ke liye join karein.</p>
-    <a href="https://wa.me/255716945971" target="_blank" rel="noopener noreferrer" class="gen" style="text-decoration:none;margin-top:8px"><i class="fab fa-whatsapp"></i> Open WhatsApp</a>
+    <div class="ptitle"><i class="fab fa-whatsapp"></i> <span data-l="chT">Official Channel</span></div>
+    <p class="ptext" data-l="chP">Join for updates, announcements and support.</p>
+    <a href="https://wa.me/255716945971" target="_blank" rel="noopener noreferrer" class="gen" style="text-decoration:none;margin-top:8px"><i class="fab fa-whatsapp"></i> <span data-l="open">Open WhatsApp</span></a>
   </div></div>
   <div class="pover" id="securityPanel"><div class="pbox"><button class="pclose" data-x="securityPanel"><i class="fas fa-times"></i></button>
-    <div class="ptitle"><i class="fas fa-lock"></i> Security Architecture</div>
-    <p class="ptext">Fully <strong style="color:var(--text)">end-to-end secure</strong>. Number aur session private rehte hain.</p>
-    <ul class="plist"><li><strong style="color:var(--text)">Zero Data Storage</strong> – kuch permanent store nahi hota.</li><li><strong style="color:var(--text)">Encrypted Socket</strong> – har connection encrypted.</li><li><strong style="color:var(--text)">Session Guard</strong> – anti-drop + auto reconnect.</li><li><strong style="color:var(--text)">No Third-Party</strong> – data share nahi hota.</li></ul>
+    <div class="ptitle"><i class="fas fa-lock"></i> <span data-l="secT">Security</span></div>
+    <p class="ptext" data-l="secP">After pairing, the bot becomes a linked device on your WhatsApp.</p>
+    <ul class="plist"><li data-l="s1">Pair only your own number.</li><li data-l="s2">Never share your pairing code with anyone.</li><li data-l="s3">To remove access: WhatsApp → Linked Devices → Log out.</li></ul>
   </div></div>
   <div class="pover" id="privacyPanel"><div class="pbox"><button class="pclose" data-x="privacyPanel"><i class="fas fa-times"></i></button>
-    <div class="ptitle"><i class="fas fa-shield-alt"></i> Privacy Policy</div>
-    <p class="ptext">ᴅʀᴀxᴇɴ-ᴍɪɴɪ transparent pairing agent hai.</p>
-    <ul class="plist"><li>Koi user data store nahi hota.</li><li>Personal info share nahi hoti.</li><li>Illegal use ke liye nahi banaya.</li></ul>
+    <div class="ptitle"><i class="fas fa-shield-alt"></i> <span data-l="privT">Privacy Policy</span></div>
+    <p class="ptext" data-l="privP">ᴅʀᴀxᴇɴ-ᴍɪɴɪ is a transparent pairing agent.</p>
+    <ul class="plist"><li data-l="p1">Your linked session is used to run the bot.</li><li data-l="a2">Not made for any illegal activity.</li></ul>
   </div></div>
 
   <main class="wrap">
     <div class="card">
+      <div class="cols"><div>
       <div class="brand">
-        <div class="dp">
-          <img src="https://i.ibb.co/Wv7Wdpdq/dc952b9e29cb.jpg" alt="ᴅʀᴀxᴇɴ-ᴍɪɴɪ" onerror="this.onerror=null;this.src='/favicon.svg'">
-          <span class="v"><i class="fas fa-check"></i></span>
+        <div class="botstage">
+          <div class="bubble" id="botSay" aria-live="polite">Hello! Put your number 👋</div>
+          <svg class="bot" id="bot" viewBox="0 0 160 150" role="img" aria-label="Draxen bot">
+            <ellipse class="shadow" cx="80" cy="142" rx="38" ry="5"/>
+            <g class="float">
+              <path class="stem" d="M80 34V18"/><circle class="tip" cx="80" cy="14" r="6"/>
+              <rect class="ear" x="24" y="56" width="12" height="28" rx="6"/><rect class="ear" x="124" y="56" width="12" height="28" rx="6"/>
+              <rect class="head" x="32" y="32" width="96" height="76" rx="30"/>
+              <rect class="face" x="43" y="46" width="74" height="47" rx="20"/>
+              <g class="eyes"><ellipse class="eye" cx="64" cy="65" rx="7" ry="9"/><ellipse class="eye" cx="96" cy="65" rx="7" ry="9"/></g>
+              <g class="happy"><path d="M56 68q8-12 16 0M88 68q8-12 16 0"/></g>
+              <path class="mouth" d="M70 80q10 8 20 0"/>
+              <path class="body" d="M54 114h52q8 0 6 9l-4 9q-2 4-8 4H60q-6 0-8-4l-4-9q-2-9 6-9z"/>
+              <circle class="core" cx="80" cy="124" r="5"/>
+            </g>
+          </svg>
         </div>
         <div class="binfo">
           <div class="bname">ᴅʀᴀxᴇɴ<span class="r">-ᴍɪɴɪ</span></div>
@@ -309,6 +372,7 @@
         <div class="vipd" data-l="vipText">Premium pairing priority · faster nodes · exclusive support channel.</div>
       </div>
 
+      </div><div>
       <div class="steps">
         <div class="step"><span class="snum">1</span><span data-l="step1">Enter number</span></div>
         <div class="sline"></div>
@@ -320,7 +384,7 @@
       <div class="flabel" data-l="phone">WhatsApp Number</div>
       <div class="iwrap">
         <i class="fas fa-phone"></i>
-        <input type="tel" class="inp" id="phone" placeholder="923174838990" inputmode="numeric" maxlength="15" autocomplete="tel">
+        <input type="tel" class="inp" id="phone" placeholder="255716945971" inputmode="numeric" maxlength="15" autocomplete="tel">
       </div>
       <div class="hint"><i class="fas fa-lightbulb"></i> <span data-l="hint">Include country code (e.g. 92 for Pakistan)</span></div>
 
@@ -331,6 +395,10 @@
 
       <div class="cbox" id="cBox"><div class="cph" data-l="place">Your pairing code will appear here</div></div>
       <button type="button" class="copy" id="copyBtn"><i class="fas fa-copy"></i> <span data-l="copy">Copy Code</span></button>
+
+      </div></div>
+
+      <div class="notice" data-l="notice">🔒 Link only your own number. The linked bot can access your WhatsApp. You can remove it anytime in Linked Devices.</div>
 
       <div class="foot">© 2026 ᴅʀᴀxᴇɴ-ᴍɪɴɪ | Powered by <span style="color:var(--accent)">ᴅʀᴀxᴇɴ-ᴍɪɴɪ</span></div>
     </div>
@@ -350,7 +418,7 @@
     {id:'neon',name:'Neon',c:['#ff4db8','#06111f']},
     {id:'cyber',name:'Cyber',c:['#38bdf8','#050b1a']},
     {id:'royal',name:'Royal',c:['#a855f7','#0d0720']},
-    {id:'crimson',name:'Crimson',c:['#ef4444','#130506']},
+    {id:'crimson',name:'Crimson',c:['#ef233c','#0b0203']},
     {id:'gold',name:'Gold',c:['#fbbf24','#0f0c04']},
     {id:'aqua',name:'Aqua',c:['#14b8a6','#031317']},
     {id:'matrix',name:'Matrix',c:['#22c55e','#000']},
@@ -361,11 +429,11 @@
   ];
   var themeGrid=$('themeGrid'),themePanel=$('themePanel');
   function applyTheme(id,save){
-    var t=THEMES.filter(function(x){return x.id===id})[0]||THEMES[0];
+    var t=THEMES.filter(function(x){return x.id===id})[0]||THEMES[4];
     document.documentElement.setAttribute('data-theme',t.id);
     document.querySelector('meta[name="theme-color"]').setAttribute('content',t.c[1]);
     Array.prototype.forEach.call(themeGrid.children,function(b){b.classList.toggle('active',b.dataset.id===t.id)});
-    if(save)store.set('gmd_theme',t.id);
+    if(save)store.set('gmd_theme_v2',t.id);
   }
   THEMES.forEach(function(t){
     var b=document.createElement('button');b.type='button';b.className='sw';b.dataset.id=t.id;
@@ -375,7 +443,7 @@
     b.addEventListener('click',function(){applyTheme(t.id,true);themePanel.classList.remove('open')});
     themeGrid.appendChild(b);
   });
-  applyTheme(store.get('gmd_theme')||'emerald',false);
+  applyTheme(store.get('gmd_theme_v2')||'crimson',false);
   $('themeBtn').addEventListener('click',function(e){e.stopPropagation();themePanel.classList.toggle('open')});
   document.addEventListener('click',function(e){if(!themePanel.contains(e.target)&&e.target!==$('themeBtn')&&!$('themeBtn').contains(e.target))themePanel.classList.remove('open')});
 
@@ -396,34 +464,579 @@
 
   /* LANG */
   var i18n={
-    EN:{sub:'Ultra Pairing System',selNode:'Select Deployment Node',select:'Select',allNodes:'All Nodes',
-      infoT:'System Mainframe Node',infoD:'Connection socket is ready. Enter your number to generate a secure pairing code.',
-      vipTitle:'VIP Access Zone',vipText:'Premium pairing priority · faster nodes · exclusive support channel.',
-      phone:'WhatsApp Number',hint:'Include country code (e.g. 92 for Pakistan)',gen:'Generate Pair Code',
-      place:'Your pairing code will appear here',copy:'Copy Code',
-      about:'About',channel:'Channel',security:'Security',privacy:'Privacy',support:'Support',step1:'Enter number',step2:'Get code',step3:'Link WhatsApp'},
-    UR:{sub:'الٹرا پیئرنگ سسٹم',selNode:'ڈپلائیمنٹ نوڈ منتخب کریں',select:'منتخب',allNodes:'تمام نوڈز',
-      infoT:'سسٹم مین فریم نوڈ',infoD:'کنکشن تیار ہے۔ اپنا نمبر درج کریں اور محفوظ پیئر کوڈ حاصل کریں۔',
-      vipTitle:'VIP ایکسیس زون',vipText:'پریمیم پیئرنگ · تیز نوڈز · خصوصی سپورٹ چینل۔',
-      phone:'واٹس ایپ نمبر',hint:'کنٹری کوڈ شامل کریں (جیسے 92 پاکستان)',gen:'پیئر کوڈ بنائیں',
-      place:'آپ کا پیئر کوڈ یہاں نظر آئے گا',copy:'کوڈ کاپی کریں',
-      about:'ہمارے بارے میں',channel:'چینل',security:'سیکیورٹی',privacy:'پرائیویسی',support:'سپورٹ',step1:'نمبر درج کریں',step2:'کوڈ حاصل کریں',step3:'واٹس ایپ لنک کریں'}
-  };
-  var lang=store.get('gmd_lang')||'EN';
-  function applyLang(L){
-    lang=L;store.set('gmd_lang',L);$('langLabel').textContent=L;
-    var t=i18n[L]||i18n.EN;
-    $('subText').textContent=t.sub;
-    $('infoTitle').textContent=t.infoT;
-    $('infoText').textContent=t.infoD;
-    document.querySelectorAll('[data-l]').forEach(function(el){
-      var k=el.getAttribute('data-l');
-      if(t[k])el.textContent=t[k];
-    });
-    if(!$('genBtn').classList.contains('busy'))$('genLabel').textContent=t.gen;
+ "EN": {
+  "sub": "Ultra Pairing System",
+  "selNode": "Select Deployment Node",
+  "select": "Select",
+  "allNodes": "All Nodes",
+  "infoT": "System Mainframe Node",
+  "infoD": "Connection is ready. Enter your number to get a pairing code.",
+  "vipTitle": "VIP Access Zone",
+  "vipText": "Premium pairing priority · faster nodes · exclusive support channel.",
+  "phone": "WhatsApp Number",
+  "hint": "Include your country code (e.g. 92 for Pakistan)",
+  "gen": "Generate Pair Code",
+  "place": "Your pairing code will appear here",
+  "copy": "Copy Code",
+  "about": "About",
+  "channel": "Channel",
+  "security": "Security",
+  "privacy": "Privacy",
+  "support": "Support",
+  "step1": "Enter number",
+  "step2": "Get code",
+  "step3": "Link WhatsApp",
+  "bHello": "Hello! Put your number 👋",
+  "bFocus": "Put your number with country code",
+  "bTyping": "Keep typing... ({n} digits)",
+  "bReady": "Great! Now tap Generate 🚀",
+  "bThink": "Creating your code... ⏳",
+  "bWin": "Done! Copy your code 🎉",
+  "bOops": "Oops! Please try again",
+  "notice": "🔒 Link only your own number. The linked bot can access your WhatsApp. You can remove it anytime in Linked Devices.",
+  "aboutP": "ᴅʀᴀxᴇɴ-ᴍɪɴɪ is a simple and transparent pairing agent made to help people.",
+  "a1": "Your session is used on the server to run the bot.",
+  "a2": "Not made for any illegal activity.",
+  "a3": "Our goal is to make things easy.",
+  "chT": "Official Channel",
+  "chP": "Join for updates, announcements and support.",
+  "open": "Open WhatsApp",
+  "secT": "Security",
+  "secP": "After pairing, the bot becomes a linked device on your WhatsApp.",
+  "s1": "Pair only your own number.",
+  "s2": "Never share your pairing code with anyone.",
+  "s3": "To remove access: WhatsApp → Linked Devices → Log out.",
+  "privT": "Privacy Policy",
+  "privP": "ᴅʀᴀxᴇɴ-ᴍɪɴɪ is a transparent pairing agent.",
+  "p1": "Your linked session is used to run the bot.",
+  "theme": "Theme",
+  "busy": "Generating...",
+  "errNum": "Invalid number (10-15 digits with country code)",
+  "errNodes": "No nodes available",
+  "errFail": "Request failed",
+  "copied": "Copied!",
+  "noServers": "No servers",
+  "active": "Active",
+  "limit": "Limit",
+  "name": "English"
+ },
+ "UR": {
+  "sub": "الٹرا پیئرنگ سسٹم",
+  "selNode": "سرور نوڈ منتخب کریں",
+  "select": "منتخب",
+  "allNodes": "تمام نوڈز",
+  "infoT": "سسٹم مین فریم نوڈ",
+  "infoD": "کنکشن تیار ہے۔ پیئر کوڈ کے لیے اپنا نمبر درج کریں۔",
+  "vipTitle": "وی آئی پی زون",
+  "vipText": "پریمیم پیئرنگ · تیز نوڈز · خصوصی سپورٹ چینل",
+  "phone": "واٹس ایپ نمبر",
+  "hint": "کنٹری کوڈ شامل کریں (جیسے پاکستان کے لیے 92)",
+  "gen": "پیئر کوڈ بنائیں",
+  "place": "آپ کا پیئر کوڈ یہاں نظر آئے گا",
+  "copy": "کوڈ کاپی کریں",
+  "about": "ہمارے بارے میں",
+  "channel": "چینل",
+  "security": "سیکیورٹی",
+  "privacy": "پرائیویسی",
+  "support": "سپورٹ",
+  "step1": "نمبر لکھیں",
+  "step2": "کوڈ لیں",
+  "step3": "لنک کریں",
+  "bHello": "السلام علیکم! اپنا نمبر لکھیں 👋",
+  "bFocus": "کنٹری کوڈ کے ساتھ نمبر لکھیں",
+  "bTyping": "لکھتے رہیں... ({n} ہندسے)",
+  "bReady": "زبردست! اب بٹن دبائیں 🚀",
+  "bThink": "کوڈ بن رہا ہے... ⏳",
+  "bWin": "ہو گیا! کوڈ کاپی کریں 🎉",
+  "bOops": "اوہ! دوبارہ کوشش کریں",
+  "notice": "🔒 صرف اپنا نمبر لنک کریں۔ لنک شدہ بوٹ آپ کے واٹس ایپ تک رسائی رکھتا ہے۔ آپ اسے Linked Devices سے ہٹا سکتے ہیں۔",
+  "aboutP": "ᴅʀᴀxᴇɴ-ᴍɪɴɪ لوگوں کی مدد کے لیے ایک سادہ اور شفاف پیئرنگ ایجنٹ ہے۔",
+  "a1": "بوٹ چلانے کے لیے آپ کا سیشن سرور پر استعمال ہوتا ہے۔",
+  "a2": "غیر قانونی سرگرمی کے لیے نہیں بنایا گیا۔",
+  "a3": "ہمارا مقصد آسانی ہے۔",
+  "chT": "آفیشل چینل",
+  "chP": "اپ ڈیٹس اور سپورٹ کے لیے شامل ہوں۔",
+  "open": "واٹس ایپ کھولیں",
+  "secT": "سیکیورٹی",
+  "secP": "پیئرنگ کے بعد بوٹ آپ کے واٹس ایپ کا لنک شدہ ڈیوائس بن جاتا ہے۔",
+  "s1": "صرف اپنا نمبر پیئر کریں۔",
+  "s2": "اپنا کوڈ کسی کو نہ دیں۔",
+  "s3": "رسائی ختم کرنے کے لیے: واٹس ایپ ← Linked Devices ← Log out",
+  "privT": "پرائیویسی پالیسی",
+  "privP": "ᴅʀᴀxᴇɴ-ᴍɪɴɪ ایک شفاف پیئرنگ ایجنٹ ہے۔",
+  "p1": "آپ کا لنک شدہ سیشن بوٹ چلانے کے لیے استعمال ہوتا ہے۔",
+  "theme": "تھیم",
+  "busy": "کوڈ بن رہا ہے...",
+  "errNum": "غلط نمبر (کنٹری کوڈ سمیت 10 سے 15 ہندسے)",
+  "errNodes": "کوئی نوڈ دستیاب نہیں",
+  "errFail": "درخواست ناکام",
+  "copied": "کاپی ہو گیا!",
+  "noServers": "کوئی سرور نہیں",
+  "active": "فعال",
+  "limit": "حد",
+  "name": "اردو"
+ },
+ "HI": {
+  "sub": "अल्ट्रा पेयरिंग सिस्टम",
+  "selNode": "सर्वर नोड चुनें",
+  "select": "चुनें",
+  "allNodes": "सभी नोड",
+  "infoT": "सिस्टम मेनफ्रेम नोड",
+  "infoD": "कनेक्शन तैयार है। पेयरिंग कोड के लिए अपना नंबर डालें।",
+  "vipTitle": "VIP ज़ोन",
+  "vipText": "प्रीमियम पेयरिंग · तेज़ नोड · विशेष सपोर्ट चैनल",
+  "phone": "WhatsApp नंबर",
+  "hint": "देश का कोड जोड़ें (जैसे भारत के लिए 91)",
+  "gen": "पेयर कोड बनाएँ",
+  "place": "आपका पेयरिंग कोड यहाँ दिखेगा",
+  "copy": "कोड कॉपी करें",
+  "about": "परिचय",
+  "channel": "चैनल",
+  "security": "सुरक्षा",
+  "privacy": "गोपनीयता",
+  "support": "सहायता",
+  "step1": "नंबर डालें",
+  "step2": "कोड पाएँ",
+  "step3": "लिंक करें",
+  "bHello": "नमस्ते! अपना नंबर डालें 👋",
+  "bFocus": "देश के कोड के साथ नंबर डालें",
+  "bTyping": "लिखते रहें... ({n} अंक)",
+  "bReady": "बढ़िया! अब बटन दबाएँ 🚀",
+  "bThink": "कोड बन रहा है... ⏳",
+  "bWin": "हो गया! कोड कॉपी करें 🎉",
+  "bOops": "ओह! फिर कोशिश करें",
+  "notice": "🔒 केवल अपना नंबर लिंक करें। लिंक किया गया बॉट आपके WhatsApp तक पहुँच सकता है। इसे Linked Devices से कभी भी हटा सकते हैं।",
+  "aboutP": "ᴅʀᴀxᴇɴ-ᴍɪɴɪ लोगों की मदद के लिए एक सरल और पारदर्शी पेयरिंग एजेंट है।",
+  "a1": "बॉट चलाने के लिए आपका सेशन सर्वर पर इस्तेमाल होता है।",
+  "a2": "किसी गैरकानूनी काम के लिए नहीं है।",
+  "a3": "हमारा लक्ष्य काम आसान करना है।",
+  "chT": "आधिकारिक चैनल",
+  "chP": "अपडेट और सहायता के लिए जुड़ें।",
+  "open": "WhatsApp खोलें",
+  "secT": "सुरक्षा",
+  "secP": "पेयरिंग के बाद बॉट आपके WhatsApp का लिंक किया हुआ डिवाइस बन जाता है।",
+  "s1": "केवल अपना नंबर पेयर करें।",
+  "s2": "अपना कोड किसी को न बताएँ।",
+  "s3": "पहुँच हटाने के लिए: WhatsApp → Linked Devices → Log out",
+  "privT": "गोपनीयता नीति",
+  "privP": "ᴅʀᴀxᴇɴ-ᴍɪɴɪ एक पारदर्शी पेयरिंग एजेंट है।",
+  "p1": "आपका लिंक किया हुआ सेशन बॉट चलाने में इस्तेमाल होता है।",
+  "theme": "थीम",
+  "busy": "बन रहा है...",
+  "errNum": "गलत नंबर (देश के कोड सहित 10-15 अंक)",
+  "errNodes": "कोई नोड उपलब्ध नहीं",
+  "errFail": "अनुरोध विफल",
+  "copied": "कॉपी हो गया!",
+  "noServers": "कोई सर्वर नहीं",
+  "active": "सक्रिय",
+  "limit": "सीमा",
+  "name": "हिन्दी"
+ },
+ "AR": {
+  "sub": "نظام الاقتران المتطور",
+  "selNode": "اختر الخادم",
+  "select": "اختيار",
+  "allNodes": "كل الخوادم",
+  "infoT": "الخادم الرئيسي",
+  "infoD": "الاتصال جاهز. أدخل رقمك للحصول على رمز الاقتران.",
+  "vipTitle": "منطقة VIP",
+  "vipText": "أولوية مميزة · خوادم أسرع · قناة دعم خاصة",
+  "phone": "رقم واتساب",
+  "hint": "أضف رمز الدولة (مثل 966 للسعودية)",
+  "gen": "إنشاء رمز الاقتران",
+  "place": "سيظهر رمز الاقتران هنا",
+  "copy": "نسخ الرمز",
+  "about": "حول",
+  "channel": "القناة",
+  "security": "الأمان",
+  "privacy": "الخصوصية",
+  "support": "الدعم",
+  "step1": "أدخل الرقم",
+  "step2": "احصل على الرمز",
+  "step3": "اربط واتساب",
+  "bHello": "مرحباً! أدخل رقمك 👋",
+  "bFocus": "أدخل رقمك مع رمز الدولة",
+  "bTyping": "تابع الكتابة... ({n} أرقام)",
+  "bReady": "رائع! اضغط على إنشاء 🚀",
+  "bThink": "جارٍ إنشاء الرمز... ⏳",
+  "bWin": "تم! انسخ الرمز 🎉",
+  "bOops": "عذراً! حاول مرة أخرى",
+  "notice": "🔒 اربط رقمك فقط. يمكن للبوت المرتبط الوصول إلى واتساب الخاص بك، ويمكنك إزالته من الأجهزة المرتبطة.",
+  "aboutP": "ᴅʀᴀxᴇɴ-ᴍɪɴɪ أداة اقتران بسيطة وشفافة لمساعدة الناس.",
+  "a1": "تُستخدم جلستك على الخادم لتشغيل البوت.",
+  "a2": "غير مخصص لأي نشاط غير قانوني.",
+  "a3": "هدفنا تسهيل الأمور.",
+  "chT": "القناة الرسمية",
+  "chP": "انضم للتحديثات والدعم.",
+  "open": "افتح واتساب",
+  "secT": "الأمان",
+  "secP": "بعد الاقتران يصبح البوت جهازاً مرتبطاً بحسابك.",
+  "s1": "اربط رقمك فقط.",
+  "s2": "لا تشارك الرمز مع أي شخص.",
+  "s3": "لإزالة الوصول: واتساب ← الأجهزة المرتبطة ← تسجيل الخروج",
+  "privT": "سياسة الخصوصية",
+  "privP": "ᴅʀᴀxᴇɴ-ᴍɪɴɪ أداة اقتران شفافة.",
+  "p1": "تُستخدم جلستك المرتبطة لتشغيل البوت.",
+  "theme": "المظهر",
+  "busy": "جارٍ الإنشاء...",
+  "errNum": "رقم غير صحيح (10-15 رقماً مع رمز الدولة)",
+  "errNodes": "لا توجد خوادم متاحة",
+  "errFail": "فشل الطلب",
+  "copied": "تم النسخ!",
+  "noServers": "لا توجد خوادم",
+  "active": "نشط",
+  "limit": "الحد",
+  "name": "العربية"
+ },
+ "FR": {
+  "sub": "Système d'appairage Ultra",
+  "selNode": "Choisir un serveur",
+  "select": "Choisir",
+  "allNodes": "Tous les serveurs",
+  "infoT": "Serveur principal",
+  "infoD": "La connexion est prête. Entrez votre numéro pour obtenir un code.",
+  "vipTitle": "Zone VIP",
+  "vipText": "Priorité premium · serveurs rapides · support exclusif",
+  "phone": "Numéro WhatsApp",
+  "hint": "Ajoutez l'indicatif du pays (ex. 33 pour la France)",
+  "gen": "Générer le code",
+  "place": "Votre code apparaîtra ici",
+  "copy": "Copier le code",
+  "about": "À propos",
+  "channel": "Chaîne",
+  "security": "Sécurité",
+  "privacy": "Confidentialité",
+  "support": "Assistance",
+  "step1": "Numéro",
+  "step2": "Code",
+  "step3": "Associer",
+  "bHello": "Bonjour ! Entrez votre numéro 👋",
+  "bFocus": "Entrez votre numéro avec l'indicatif",
+  "bTyping": "Continuez... ({n} chiffres)",
+  "bReady": "Parfait ! Appuyez sur Générer 🚀",
+  "bThink": "Création du code... ⏳",
+  "bWin": "Terminé ! Copiez le code 🎉",
+  "bOops": "Oups ! Réessayez",
+  "notice": "🔒 Associez uniquement votre numéro. Le bot associé peut accéder à votre WhatsApp. Retirez-le à tout moment dans Appareils connectés.",
+  "aboutP": "ᴅʀᴀxᴇɴ-ᴍɪɴɪ est un outil d'appairage simple et transparent.",
+  "a1": "Votre session est utilisée sur le serveur pour faire fonctionner le bot.",
+  "a2": "Il n'est pas destiné à des activités illégales.",
+  "a3": "Notre but est de vous simplifier la vie.",
+  "chT": "Chaîne officielle",
+  "chP": "Rejoignez-nous pour les nouveautés et l'aide.",
+  "open": "Ouvrir WhatsApp",
+  "secT": "Sécurité",
+  "secP": "Après l'appairage, le bot devient un appareil connecté à votre WhatsApp.",
+  "s1": "Associez uniquement votre numéro.",
+  "s2": "Ne partagez jamais votre code.",
+  "s3": "Pour retirer l'accès : WhatsApp → Appareils connectés → Déconnecter",
+  "privT": "Politique de confidentialité",
+  "privP": "ᴅʀᴀxᴇɴ-ᴍɪɴɪ est un outil d'appairage transparent.",
+  "p1": "Votre session associée sert à faire fonctionner le bot.",
+  "theme": "Thème",
+  "busy": "Génération...",
+  "errNum": "Numéro invalide (10 à 15 chiffres avec indicatif)",
+  "errNodes": "Aucun serveur disponible",
+  "errFail": "Échec de la demande",
+  "copied": "Copié !",
+  "noServers": "Aucun serveur",
+  "active": "Actifs",
+  "limit": "Limite",
+  "name": "Français"
+ },
+ "ID": {
+  "sub": "Sistem Pairing Ultra",
+  "selNode": "Pilih Server",
+  "select": "Pilih",
+  "allNodes": "Semua Server",
+  "infoT": "Server Utama",
+  "infoD": "Koneksi siap. Masukkan nomor Anda untuk mendapat kode pairing.",
+  "vipTitle": "Zona VIP",
+  "vipText": "Prioritas premium · server cepat · dukungan eksklusif",
+  "phone": "Nomor WhatsApp",
+  "hint": "Sertakan kode negara (mis. 62 untuk Indonesia)",
+  "gen": "Buat Kode Pairing",
+  "place": "Kode pairing Anda akan muncul di sini",
+  "copy": "Salin Kode",
+  "about": "Tentang",
+  "channel": "Saluran",
+  "security": "Keamanan",
+  "privacy": "Privasi",
+  "support": "Bantuan",
+  "step1": "Isi nomor",
+  "step2": "Ambil kode",
+  "step3": "Tautkan",
+  "bHello": "Halo! Masukkan nomor Anda 👋",
+  "bFocus": "Masukkan nomor dengan kode negara",
+  "bTyping": "Lanjutkan... ({n} digit)",
+  "bReady": "Bagus! Tekan tombol Buat 🚀",
+  "bThink": "Membuat kode... ⏳",
+  "bWin": "Selesai! Salin kodenya 🎉",
+  "bOops": "Ups! Coba lagi",
+  "notice": "🔒 Tautkan hanya nomor Anda sendiri. Bot tertaut dapat mengakses WhatsApp Anda. Hapus kapan saja di Perangkat Tertaut.",
+  "aboutP": "ᴅʀᴀxᴇɴ-ᴍɪɴɪ adalah alat pairing yang sederhana dan transparan.",
+  "a1": "Sesi Anda dipakai di server untuk menjalankan bot.",
+  "a2": "Tidak dibuat untuk kegiatan ilegal.",
+  "a3": "Tujuan kami adalah mempermudah.",
+  "chT": "Saluran Resmi",
+  "chP": "Gabung untuk info terbaru dan bantuan.",
+  "open": "Buka WhatsApp",
+  "secT": "Keamanan",
+  "secP": "Setelah pairing, bot menjadi perangkat tertaut di WhatsApp Anda.",
+  "s1": "Tautkan hanya nomor Anda sendiri.",
+  "s2": "Jangan bagikan kode Anda.",
+  "s3": "Cabut akses: WhatsApp → Perangkat Tertaut → Keluar",
+  "privT": "Kebijakan Privasi",
+  "privP": "ᴅʀᴀxᴇɴ-ᴍɪɴɪ adalah alat pairing yang transparan.",
+  "p1": "Sesi tertaut Anda dipakai untuk menjalankan bot.",
+  "theme": "Tema",
+  "busy": "Membuat...",
+  "errNum": "Nomor tidak valid (10-15 digit dengan kode negara)",
+  "errNodes": "Tidak ada server tersedia",
+  "errFail": "Permintaan gagal",
+  "copied": "Tersalin!",
+  "noServers": "Tidak ada server",
+  "active": "Aktif",
+  "limit": "Batas",
+  "name": "Indonesia"
+ },
+ "SW": {
+  "sub": "Mfumo wa Kuunganisha",
+  "selNode": "Chagua Seva",
+  "select": "Chagua",
+  "allNodes": "Seva Zote",
+  "infoT": "Seva Kuu",
+  "infoD": "Muunganisho uko tayari. Weka namba yako upate msimbo.",
+  "vipTitle": "Eneo la VIP",
+  "vipText": "Kipaumbele maalum · seva za haraka · msaada wa kipekee",
+  "phone": "Namba ya WhatsApp",
+  "hint": "Weka msimbo wa nchi (mf. 255 kwa Tanzania)",
+  "gen": "Tengeneza Msimbo",
+  "place": "Msimbo wako utaonekana hapa",
+  "copy": "Nakili Msimbo",
+  "about": "Kuhusu",
+  "channel": "Chaneli",
+  "security": "Usalama",
+  "privacy": "Faragha",
+  "support": "Msaada",
+  "step1": "Weka namba",
+  "step2": "Pata msimbo",
+  "step3": "Unganisha",
+  "bHello": "Habari! Weka namba yako 👋",
+  "bFocus": "Weka namba na msimbo wa nchi",
+  "bTyping": "Endelea... (tarakimu {n})",
+  "bReady": "Vizuri! Bonyeza Tengeneza 🚀",
+  "bThink": "Msimbo unatengenezwa... ⏳",
+  "bWin": "Tayari! Nakili msimbo 🎉",
+  "bOops": "Samahani! Jaribu tena",
+  "notice": "🔒 Unganisha namba yako tu. Boti iliyounganishwa inaweza kufikia WhatsApp yako. Iondoe wakati wowote kwenye Vifaa Vilivyounganishwa.",
+  "aboutP": "ᴅʀᴀxᴇɴ-ᴍɪɴɪ ni zana rahisi na wazi ya kuunganisha.",
+  "a1": "Kipindi chako hutumika kwenye seva kuendesha boti.",
+  "a2": "Haikutengenezwa kwa shughuli haramu.",
+  "a3": "Lengo letu ni kurahisisha mambo.",
+  "chT": "Chaneli Rasmi",
+  "chP": "Jiunge kupata taarifa na msaada.",
+  "open": "Fungua WhatsApp",
+  "secT": "Usalama",
+  "secP": "Baada ya kuunganisha, boti huwa kifaa kilichounganishwa kwenye WhatsApp yako.",
+  "s1": "Unganisha namba yako tu.",
+  "s2": "Usimpe mtu msimbo wako.",
+  "s3": "Kuondoa: WhatsApp → Vifaa Vilivyounganishwa → Toka",
+  "privT": "Sera ya Faragha",
+  "privP": "ᴅʀᴀxᴇɴ-ᴍɪɴɪ ni zana wazi ya kuunganisha.",
+  "p1": "Kipindi chako hutumika kuendesha boti.",
+  "theme": "Mandhari",
+  "busy": "Inatengeneza...",
+  "errNum": "Namba si sahihi (tarakimu 10-15 na msimbo wa nchi)",
+  "errNodes": "Hakuna seva inayopatikana",
+  "errFail": "Ombi limeshindikana",
+  "copied": "Imenakiliwa!",
+  "noServers": "Hakuna seva",
+  "active": "Hai",
+  "limit": "Kikomo",
+  "name": "Kiswahili (Tanzania)"
+ },
+ "ES": {
+  "sub": "Sistema de vinculación Ultra",
+  "selNode": "Elegir servidor",
+  "select": "Elegir",
+  "allNodes": "Todos los servidores",
+  "infoT": "Servidor principal",
+  "infoD": "Conexión lista. Escribe tu número para obtener un código.",
+  "vipTitle": "Zona VIP",
+  "vipText": "Prioridad premium · servidores rápidos · soporte exclusivo",
+  "phone": "Número de WhatsApp",
+  "hint": "Incluye el código de país (ej. 34 para España)",
+  "gen": "Generar código",
+  "place": "Tu código aparecerá aquí",
+  "copy": "Copiar código",
+  "about": "Acerca de",
+  "channel": "Canal",
+  "security": "Seguridad",
+  "privacy": "Privacidad",
+  "support": "Soporte",
+  "step1": "Tu número",
+  "step2": "Tu código",
+  "step3": "Vincular",
+  "bHello": "¡Hola! Escribe tu número 👋",
+  "bFocus": "Escribe tu número con código de país",
+  "bTyping": "Sigue... ({n} dígitos)",
+  "bReady": "¡Genial! Pulsa Generar 🚀",
+  "bThink": "Creando tu código... ⏳",
+  "bWin": "¡Listo! Copia tu código 🎉",
+  "bOops": "¡Ups! Inténtalo de nuevo",
+  "notice": "🔒 Vincula solo tu número. El bot vinculado puede acceder a tu WhatsApp. Quítalo cuando quieras en Dispositivos vinculados.",
+  "aboutP": "ᴅʀᴀxᴇɴ-ᴍɪɴɪ es una herramienta de vinculación simple y transparente.",
+  "a1": "Tu sesión se usa en el servidor para ejecutar el bot.",
+  "a2": "No está hecho para actividades ilegales.",
+  "a3": "Queremos facilitarte las cosas.",
+  "chT": "Canal oficial",
+  "chP": "Únete para novedades y ayuda.",
+  "open": "Abrir WhatsApp",
+  "secT": "Seguridad",
+  "secP": "Tras vincular, el bot queda como dispositivo vinculado de tu WhatsApp.",
+  "s1": "Vincula solo tu número.",
+  "s2": "Nunca compartas tu código.",
+  "s3": "Para quitar el acceso: WhatsApp → Dispositivos vinculados → Cerrar sesión",
+  "privT": "Política de privacidad",
+  "privP": "ᴅʀᴀxᴇɴ-ᴍɪɴɪ es una herramienta de vinculación transparente.",
+  "p1": "Tu sesión vinculada se usa para ejecutar el bot.",
+  "theme": "Tema",
+  "busy": "Generando...",
+  "errNum": "Número no válido (10-15 dígitos con código de país)",
+  "errNodes": "No hay servidores disponibles",
+  "errFail": "Error en la solicitud",
+  "copied": "¡Copiado!",
+  "noServers": "Sin servidores",
+  "active": "Activos",
+  "limit": "Límite",
+  "name": "Español"
+ },
+ "PT": {
+  "sub": "Sistema de pareamento Ultra",
+  "selNode": "Escolher servidor",
+  "select": "Escolher",
+  "allNodes": "Todos os servidores",
+  "infoT": "Servidor principal",
+  "infoD": "Conexão pronta. Digite seu número para obter um código.",
+  "vipTitle": "Área VIP",
+  "vipText": "Prioridade premium · servidores rápidos · suporte exclusivo",
+  "phone": "Número do WhatsApp",
+  "hint": "Inclua o código do país (ex. 55 para o Brasil)",
+  "gen": "Gerar código",
+  "place": "Seu código aparecerá aqui",
+  "copy": "Copiar código",
+  "about": "Sobre",
+  "channel": "Canal",
+  "security": "Segurança",
+  "privacy": "Privacidade",
+  "support": "Suporte",
+  "step1": "Seu número",
+  "step2": "Seu código",
+  "step3": "Conectar",
+  "bHello": "Olá! Digite seu número 👋",
+  "bFocus": "Digite o número com o código do país",
+  "bTyping": "Continue... ({n} dígitos)",
+  "bReady": "Ótimo! Toque em Gerar 🚀",
+  "bThink": "Criando seu código... ⏳",
+  "bWin": "Pronto! Copie o código 🎉",
+  "bOops": "Ops! Tente novamente",
+  "notice": "🔒 Conecte apenas o seu número. O bot conectado pode acessar seu WhatsApp. Remova quando quiser em Aparelhos conectados.",
+  "aboutP": "ᴅʀᴀxᴇɴ-ᴍɪɴɪ é uma ferramenta de pareamento simples e transparente.",
+  "a1": "Sua sessão é usada no servidor para executar o bot.",
+  "a2": "Não foi feito para atividades ilegais.",
+  "a3": "Nosso objetivo é facilitar.",
+  "chT": "Canal oficial",
+  "chP": "Entre para receber novidades e ajuda.",
+  "open": "Abrir WhatsApp",
+  "secT": "Segurança",
+  "secP": "Após parear, o bot vira um aparelho conectado ao seu WhatsApp.",
+  "s1": "Conecte apenas o seu número.",
+  "s2": "Nunca compartilhe seu código.",
+  "s3": "Para remover: WhatsApp → Aparelhos conectados → Sair",
+  "privT": "Política de privacidade",
+  "privP": "ᴅʀᴀxᴇɴ-ᴍɪɴɪ é uma ferramenta de pareamento transparente.",
+  "p1": "Sua sessão conectada é usada para executar o bot.",
+  "theme": "Tema",
+  "busy": "Gerando...",
+  "errNum": "Número inválido (10-15 dígitos com código do país)",
+  "errNodes": "Nenhum servidor disponível",
+  "errFail": "Falha na solicitação",
+  "copied": "Copiado!",
+  "noServers": "Sem servidores",
+  "active": "Ativos",
+  "limit": "Limite",
+  "name": "Português"
+ },
+ "BN": {
+  "sub": "আল্ট্রা পেয়ারিং সিস্টেম",
+  "selNode": "সার্ভার বাছুন",
+  "select": "বাছুন",
+  "allNodes": "সব সার্ভার",
+  "infoT": "প্রধান সার্ভার",
+  "infoD": "সংযোগ প্রস্তুত। কোড পেতে আপনার নম্বর দিন।",
+  "vipTitle": "VIP জোন",
+  "vipText": "প্রিমিয়াম অগ্রাধিকার · দ্রুত সার্ভার · বিশেষ সাপোর্ট",
+  "phone": "WhatsApp নম্বর",
+  "hint": "দেশের কোড দিন (যেমন বাংলাদেশের জন্য 880)",
+  "gen": "কোড তৈরি করুন",
+  "place": "আপনার কোড এখানে দেখা যাবে",
+  "copy": "কোড কপি করুন",
+  "about": "পরিচিতি",
+  "channel": "চ্যানেল",
+  "security": "নিরাপত্তা",
+  "privacy": "গোপনীয়তা",
+  "support": "সাপোর্ট",
+  "step1": "নম্বর দিন",
+  "step2": "কোড নিন",
+  "step3": "লিংক করুন",
+  "bHello": "হ্যালো! আপনার নম্বর দিন 👋",
+  "bFocus": "দেশের কোডসহ নম্বর দিন",
+  "bTyping": "লিখতে থাকুন... ({n} অঙ্ক)",
+  "bReady": "দারুণ! এবার বোতাম চাপুন 🚀",
+  "bThink": "কোড তৈরি হচ্ছে... ⏳",
+  "bWin": "হয়ে গেছে! কোড কপি করুন 🎉",
+  "bOops": "আবার চেষ্টা করুন",
+  "notice": "🔒 শুধু নিজের নম্বর লিংক করুন। লিংক করা বট আপনার WhatsApp ব্যবহার করতে পারে। Linked Devices থেকে যেকোনো সময় সরাতে পারবেন।",
+  "aboutP": "ᴅʀᴀxᴇɴ-ᴍɪɴɪ একটি সহজ ও স্বচ্ছ পেয়ারিং টুল।",
+  "a1": "বট চালাতে আপনার সেশন সার্ভারে ব্যবহৃত হয়।",
+  "a2": "অবৈধ কাজের জন্য নয়।",
+  "a3": "আমাদের লক্ষ্য কাজ সহজ করা।",
+  "chT": "অফিসিয়াল চ্যানেল",
+  "chP": "আপডেট ও সাহায্যের জন্য যোগ দিন।",
+  "open": "WhatsApp খুলুন",
+  "secT": "নিরাপত্তা",
+  "secP": "পেয়ারিংয়ের পর বট আপনার WhatsApp-এর লিংক করা ডিভাইস হয়ে যায়।",
+  "s1": "শুধু নিজের নম্বর পেয়ার করুন।",
+  "s2": "কাউকে কোড দেবেন না।",
+  "s3": "সরাতে: WhatsApp → Linked Devices → Log out",
+  "privT": "গোপনীয়তা নীতি",
+  "privP": "ᴅʀᴀxᴇɴ-ᴍɪɴɪ একটি স্বচ্ছ পেয়ারিং টুল।",
+  "p1": "আপনার লিংক করা সেশন বট চালাতে ব্যবহৃত হয়।",
+  "theme": "থিম",
+  "busy": "তৈরি হচ্ছে...",
+  "errNum": "ভুল নম্বর (দেশের কোডসহ ১০-১৫ অঙ্ক)",
+  "errNodes": "কোনো সার্ভার নেই",
+  "errFail": "অনুরোধ ব্যর্থ",
+  "copied": "কপি হয়েছে!",
+  "noServers": "সার্ভার নেই",
+  "active": "সক্রিয়",
+  "limit": "সীমা",
+  "name": "বাংলা"
+ }
+};
+  var lang=store.get('gmd_lang');if(!i18n[lang])lang='EN';
+  function applyLang(c){
+    lang=c;store.set('gmd_lang',c);$('langSel').value=c;
+    var t=i18n[c],rtl=c==='UR'||c==='AR';
+    document.documentElement.lang=c.toLowerCase();
+    Array.prototype.forEach.call(document.querySelectorAll('.card,.pbox,.drawer'),function(el){el.dir=rtl?'rtl':'ltr'});
+    $('subText').textContent=t.sub;$('infoTitle').textContent=t.infoT;$('infoText').textContent=t.infoD;
+    document.querySelectorAll('[data-l]').forEach(function(el){var k=el.getAttribute('data-l');if(t[k])el.textContent=t[k]});
+    if($('genBtn').classList.contains('busy'))$('genLabel').textContent=t.busy;
+    document.dispatchEvent(new Event('langchange'));
   }
-  applyLang(lang);
-  $('langBtn').addEventListener('click',function(){applyLang(lang==='EN'?'UR':'EN')});
+  $('langSel').addEventListener('change',function(e){applyLang(e.target.value);renderNode()});
 
   /* PAIRING (same API logic) */
   var allServers=[],statuses={},selectedServer=null,currentCode=null,busy=false,toastT=null;
@@ -477,15 +1090,15 @@
   function renderNode(){
     var st=selectedServer?statuses[selectedServer]:null;
     if(!selectedServer||!st){
-      $('nodeActive').textContent='Active: --';
-      $('nodeLimit').textContent='Limit: --';
+      $('nodeActive').textContent=i18n[lang].active+': --';
+      $('nodeLimit').textContent=i18n[lang].limit+': --';
       $('genBtn').disabled=true;
       $('infoTitle').textContent=i18n[lang].infoT;
       return;
     }
     var lv=lvl(st);
-    $('nodeActive').textContent='Active: '+st.count;
-    $('nodeLimit').textContent='Limit: '+st.limit;
+    $('nodeActive').textContent=i18n[lang].active+': '+st.count;
+    $('nodeLimit').textContent=i18n[lang].limit+': '+st.limit;
     $('infoTitle').textContent=nLabel(selectedServer);
     $('genBtn').disabled=busy||!avail(st);
   }
@@ -566,14 +1179,14 @@
   $('genBtn').addEventListener('click',async function(){
     if(busy)return;
     var phone=$('phone').value.trim().replace(/[^\d]/g,'');
-    if(!phone||phone.length<10||phone.length>15){showErr('Invalid number (10-15 digits with country code)');return}
+    if(!phone||phone.length<10||phone.length>15){showErr(i18n[lang].errNum);return}
     busy=true;$('genBtn').classList.add('busy');$('genBtn').disabled=true;
-    $('genLabel').textContent=lang==='UR'?'تیار ہو رہا ہے...':'Generating...';
+    $('genLabel').textContent=i18n[lang].busy;
     resetCode();
     try{
       await refreshAll();
       if(!selectedServer)await autoPick();
-      if(!selectedServer){showErr('No nodes available');busy=false;$('genBtn').classList.remove('busy');renderNode();return}
+      if(!selectedServer){showErr(i18n[lang].errNodes);busy=false;$('genBtn').classList.remove('busy');renderNode();return}
       var tried=[],maxA=Math.min(allServers.length,5),lastErr='';
       for(var a=0;a<maxA;a++){
         if(!selectedServer)break;
@@ -611,7 +1224,7 @@
       showErr(lastErr||'Could not generate code');toast(lastErr||'Failed',true);renderNode();
     }catch(e){
       busy=false;$('genBtn').classList.remove('busy');
-      showErr('Request failed');toast('Request failed',true);renderNode();
+      showErr(i18n[lang].errFail);toast(i18n[lang].errFail,true);renderNode();
     }
   });
 
@@ -622,12 +1235,14 @@
       var ta=document.createElement('textarea');ta.value=currentCode;ta.style.cssText='position:fixed;opacity:0';
       document.body.appendChild(ta);ta.select();document.execCommand('copy');document.body.removeChild(ta);
     }
-    toast('Copied!');
+    toast(i18n[lang].copied);
   });
 
+  window.draxenText=function(c,k){return i18n[c][k]};
+  applyLang(lang);
   (async function(){
     var ok=await loadServers();
-    if(!ok){toast('No servers',true);return}
+    if(!ok){toast(i18n[lang].noServers,true);return}
     await refreshAll();
     await autoPick();
     setInterval(async function(){
@@ -636,6 +1251,24 @@
       if(selectedServer&&!avail(statuses[selectedServer]))await autoPick();
     },15000);
   })();
+})();
+</script>
+<script>
+(function(){
+  var bot=document.getElementById('bot'),say=document.getElementById('botSay'),
+      phone=document.getElementById('phone'),gen=document.getElementById('genBtn'),box=document.getElementById('cBox'),
+      sel=document.getElementById('langSel'),key='bHello',cls='';
+  function paint(){say.textContent=window.draxenText(sel.value,key).replace('{n}',phone.value.length)}
+  function mood(c,k){cls=c;key=k;bot.setAttribute('class','bot'+(c?' '+c:''));paint()}
+  phone.addEventListener('focus',function(){mood('look','bFocus')});
+  phone.addEventListener('input',function(){mood('look',phone.value.length<10?'bTyping':'bReady')});
+  document.addEventListener('langchange',paint);
+  paint();
+  new MutationObserver(function(){
+    if(gen.classList.contains('busy'))mood('think','bThink');
+    else if(box.classList.contains('has'))mood('win','bWin');
+    else if(box.classList.contains('err'))mood('oops','bOops');
+  }).observe(box.parentNode,{subtree:true,attributes:true,attributeFilter:['class']});
 })();
 </script>
 </body>
